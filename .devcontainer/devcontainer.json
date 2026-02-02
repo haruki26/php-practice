@@ -1,0 +1,15 @@
+{
+    "name": "PHP Practice Dev Container",
+    "dockerComposeFile": ["./docker-compose.yaml"],
+    "service": "app",
+    "workspaceFolder": "/workspace",
+    "remoteUser": "vscode",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "devsense.phptools-vscode"
+            ]
+        }
+    },
+    "postAttachCommand": "ln -sf /workspace/src /var/www/html/app"
+}
